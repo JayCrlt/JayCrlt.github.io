@@ -20,7 +20,7 @@
     .gallery-item:hover .caption {transform: translateY(0);}
     .button-container{display:flex;justify-content:space-between;max-width:900px;margin:1em auto;}
     .button-container .w3-button{flex:1;margin:0 0.5em;text-align:center;}
-    @media(max-width:600px){.gallery-item{flex:0 0 45%;height:120px;}.button-container{flex-direction:column;}.button-container .w3-button{margin:0.5em 0;}}
+    @media(max-width:600px){.w3-col.w3-padding-large{padding-left:3px!important;padding-right:3px!important;}.gallery{margin:0;}.gallery-item{flex:0 0 calc(50% - 6px);height:auto;aspect-ratio:1/1;margin:3px;}.button-container{flex-direction:column;}.button-container .w3-button{margin:0.5em 0;}}
     /* Large view (lightbox) */
     #viewer{display:none;position:fixed;z-index:1000;inset:0;background:rgba(0,0,0,.88);align-items:center;justify-content:center;flex-direction:column;cursor:zoom-out;padding:16px}
     #viewer.open{display:flex}

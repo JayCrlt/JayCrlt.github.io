@@ -134,6 +134,11 @@ body, html {height: 100%; color: #777;line-height: 1.8;}
   .map-legend .tk-int {visibility: hidden}                                            /* map: keep -1.5 -0.5 +0.5 +1.5 */
   .pub-stats {flex-direction: column; align-items: center; gap: 10px}                 /* publications metrics stacked */
 }
+/* ---------- About me: bottom of the name aligned with the bottom of the text (laptop only) ---------- */
+@media screen and (min-width: 601px) {
+  #about > .w3-row {display: flex; align-items: flex-end}
+  #about > .w3-row::before, #about > .w3-row::after {display: none}
+}
 </style>
 
 <body>

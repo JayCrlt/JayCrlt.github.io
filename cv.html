@@ -208,6 +208,7 @@ body, html {height: 100%; color: #777;line-height: 1.8;}
     <div class="figs">
       <div><b id="cvPapers">&ndash;</b><span>Peer-reviewed papers</span></div>
       <div><b id="cvCites">&ndash;</b><span>Citations</span></div>
+      <div><b id="cvHtop">&ndash;</b><span>h-index</span></div>
       <div><b id="cvFunding">&ndash;</b><span>Funding secured</span></div>
       <div><b id="cvStudents">&ndash;</b><span>Students supervised</span></div>
     </div>
@@ -431,7 +432,7 @@ fetch("StatPub/citations.json?v=" + Date.now())
       if (sp.citations) total = sp.citations;
       if (sp.h_index) h = sp.h_index;
     }).catch(() => {}).finally(() => {
-      set("cvCites", total.toLocaleString("en-US")); set("cvCites2", total.toLocaleString("en-US")); set("cvH", h);
+      set("cvCites", total.toLocaleString("en-US")); set("cvCites2", total.toLocaleString("en-US")); set("cvH", h); set("cvHtop", h);
     });
   }).catch(err => console.error("Error loading citations.json:", err));
 })();
